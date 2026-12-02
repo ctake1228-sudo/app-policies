@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HERE — コンテンツリサーチ・コンテンツクリエイター</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --fg:      #1a1a2e;
+    --fg-sub:  #555;
+    --border:  #e2e5ea;
+    --bg:      #fafafa;
+    --accent:  #1D6FD6;
+    --radius:  10px;
+  }
+
+  body {
+    font-family: "Hiragino Sans", "Yu Gothic UI", "Meiryo", -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--fg);
+    font-size: 15px;
+    line-height: 1.8;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* ヘッダー */
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 24px 0;
+    background: #fff;
+  }
+  .header-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .logo {
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--fg);
+  }
+  .tagline {
+    font-size: 0.85rem;
+    color: var(--fg-sub);
+    letter-spacing: 0.03em;
+  }
+
+  /* メインコンテンツ */
+  main {
+    flex: 1;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+    width: 100%;
+  }
+
+  section {
+    margin-bottom: 52px;
+  }
+
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 14px;
+  }
+
+  h2 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--fg);
+  }
+
+  p {
+    color: var(--fg-sub);
+    margin-bottom: 10px;
+  }
+
+  /* カード */
+  .card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+  }
+
+  /* 活動リスト */
+  .activity-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .activity-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--fg-sub);
+    font-size: 0.95rem;
+  }
+  .activity-list li::before {
+    content: "—";
+    color: var(--accent);
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  /* 連絡先 */
+  .contact-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    color: var(--fg-sub);
+  }
+  .contact-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--fg);
+    min-width: 56px;
+  }
+  .contact-row a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .contact-row a:hover { text-decoration: underline; }
+
+  /* ポリシーリンク */
+  .policy-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 4px;
+  }
+  .policy-links a {
+    font-size: 0.85rem;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .policy-links a:hover { text-decoration: underline; }
+
+  /* フッター */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 20px 24px;
+    text-align: center;
+    font-size: 0.78rem;
+    color: #aaa;
+    background: #fff;
+  }
+
+  /* レスポンシブ */
+  @media (max-width: 540px) {
+    main { padding: 36px 20px 60px; }
+    .card { padding: 20px; }
+    .logo { font-size: 1.35rem; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <span class="logo">HERE</span>
+    <span class="tagline">コンテンツリサーチ・コンテンツクリエイター</span>
+  </div>
+</header>
+
+<main>
+
+  <!-- 事業について -->
+  <section>
+    <p class="section-label">About</p>
+    <div class="card">
+      <h2>更年期世代に向けた情報発信</h2>
+      <p>
+        HERE は、更年期世代の女性に向けた情報発信とコンテンツ制作を行う個人事業です。
+      </p>
+      <p>
+        SNS（Threads など）の公開投稿リサーチを通じて、読者の関心やニーズを丁寧に調べ、
+        役立つコンテンツの企画・制作に活かしています。
+      </p>
+    </div>
+  </section>
+
+  <!-- 主な活動 -->
+  <section>
+    <p class="section-label">Activities</p>
+    <div class="card">
+      <h2>主な活動</h2>
+      <ul class="activity-list">
+        <li>更年期・健康・ライフスタイルをテーマにしたコンテンツ制作</li>
+        <li>Threads などの公開投稿データを活用したトレンドリサーチ</li>
+        <li>リサーチに基づくコンテンツ企画・発信</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 使用ツール -->
+  <section>
+    <p class="section-label">Tools</p>
+    <div class="card">
+      <h2>使用ツール・サービス</h2>
+      <ul class="activity-list">
+        <li>
+          <span>
+            <strong>Threads Research Manager</strong><br>
+            Threads の公開投稿リサーチを行うための個人開発ツール。
+            Meta 公式 Threads API を使用しています。
+          </span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 連絡先 -->
+  <section>
+    <p class="section-label">Contact</p>
+    <div class="card">
+      <h2>お問い合わせ</h2>
+      <div class="contact-row">
+        <span class="contact-label">Email</span>
+        <a href="mailto:naminori.penko55@gmail.com">naminori.penko55@gmail.com</a>
+      </div>
+      <p style="margin-top:16px; font-size:0.85rem;">
+        お問い合わせはメールにてお受けしています。
+      </p>
+      <div class="policy-links" style="margin-top:20px;">
+        <a href="privacy-policy.html">プライバシーポリシー</a>
+        <a href="data-deletion.html">データ削除について</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  &copy; HERE. All rights reserved.
+</footer>
+
+</body>
+</html>
